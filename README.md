@@ -60,20 +60,20 @@ landing-page/
 
 ## 🎨 UI Previews
 
-### Home Page Screenshot
-This is a screenshot of the home page, showcasing the welcoming design and introduction to MINKS Coffee.
+### Home Page Preview
+This preview illustrates the home page, showcasing the welcoming design and introduction to MINKS Coffee.
 ![Home Page](public/home.png)
 
-### Menu Page Screenshot
-This screenshot displays the menu page, featuring various coffee options with images and details.
+### Menu Page Preview
+This preview displays the menu page, featuring various coffee options with images and details.
 ![Menu Page](public/menu.png)
 
-### Shop Page Screenshot
-A view of the shop page, highlighting the products available for purchase.
+### Shop Page Preview
+This preview showcases the shop page, highlighting the products available for purchase.
 ![Shop Page](public/shop.png)
 
-### Contact Page Screenshot
-This image shows the contact page with the form for getting in touch with the team.
+### Contact Page Preview
+This preview presents the contact page with the form for getting in touch with the team.
 ![Contact Page](public/contact.png)
 
 ---
@@ -88,7 +88,7 @@ This image shows the contact page with the form for getting in touch with the te
 
 ## 👩‍💻 Author
 
-Created with ☕ and ❤️ by the MINKS Coffee Team.
+Created with ☕ and ❤️ by Freddie Alicante.
 
 ---
 
